@@ -18,7 +18,7 @@ Le prototype d’infrastructure devra proposer :
 
 (Pas encore fait)
 
-Choix des solutions Hébergement : 
+## Choix des solutions Hébergement : 
 Deux possibilités d’hébergement sont possibles :
 
 1. Hébergement des containers directement sur un cloud.
