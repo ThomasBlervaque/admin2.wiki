@@ -55,7 +55,6 @@ Avantages :
 
 Inconvénients :
 * Des options de personnalisation limitées, avec une configuration pré-définie pour les plans VPS.
-* Des performances en deçà de celles des autres fournisseurs, notamment en termes de vitesse et de fiabilité.
 * Une gamme de fonctionnalités plus limitée que celle des autres fournisseurs.
 
 ### OVH :
@@ -73,7 +72,6 @@ Inconvénients :
 ### Vultr :
 
 Avantages :
-* Des plans VPS offrant une grande flexibilité et une gamme d'options de personnalisation pour les utilisateurs expérimentés.
 * Des performances élevées et constantes, grâce à des serveurs hautes performances et à un réseau de livraison de contenu (CDN) intégré.
 * Un support client rapide et efficace, avec un temps de réponse moyen de moins de 10 minutes.
 
@@ -83,7 +81,7 @@ Inconvénients :
 * Un support client uniquement disponible par e-mail, chat ou ticket, sans option de support téléphonique.
 * Des options de déploiement limitées pour les applications populaires, avec un focus sur les installations de base pour les utilisateurs avancés.
 
-
+Notre choix se portera sur Hostinger dû à son incroyable réputation, en effet cette solution semble etre la meilleure en terme de budget et d'apprentissage.
 
 
 
@@ -98,14 +96,26 @@ Bibliographie :
 
 Comparatif VPS vs Cloud:
 https://www.tophebergeur.com/blog/vps-vs-cloud/
-https://oxacloud.tn/blog-posts/cloud-vs-vps/#:~:text=Ainsi%2C%20la%20principale%20diff%C3%A9rence%20%C3%A9tant,maximale%20et%20une%20haute%20disponibilit%C3%A9.
+
+https://oxacloud.tn/blog-posts/cloud-vs-
+vps/#:~:text=Ainsi%2C%20la%20principale%20diff%C3%A9rence%20%C3%A9tant,maximale%20et%20une%20haute%20disponibilit%C3%A9.
+
 https://www.stackconsole.io/is-cloud-or-VPS-the-better-option
+
 https://www.youtube.com/watch?v=QQZOt59s4O0
 
 Comparatif solution VPS:
+
 https://www.presse-citron.net/hebergeur/vps/
+
 https://www.ovhcloud.com/fr/
+
 https://www.hostinger.fr/
+
 https://www.logiciels.pro/logiciel-saas/vultr/
+
+https://www.journaldugeek.com/hebergeur/hostinger/
+
+https://fr-be.trustpilot.com/review/ovhcloud.com
 
 
