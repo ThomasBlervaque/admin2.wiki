@@ -38,9 +38,6 @@ L’évolutivité, Gestion de l’infrastructure, Coût, Performance, La sécuri
 * Sécurité : Sur le cloud la sécurité est géré par le fournisseur donc une sécurité assez conséquente est présente de base, pour le VPS tout est à sécuriser sois même.
 
 
-Niveau Green IT et développement durable :
-Les fournisseur de cloud ont des centres de données massifs qui consomment une grande quantité d’énergie, ceux qui génère une empreinte carbone importante. Les VPS peuvent être hébergés sur des serveurs physiques moins puissants, ce qui réduit la consommation d’énergie, de plus les fournisseurs de VPS ont tendance à être plus transparents sur la source de leur énergie.
-
 Pour conclure les VPS offrent une performance plus prévisible et un coût inférieur pour des charges de travailles spécifiques. Le cloud peut être plus évolutif et plus facile à gérer.
 Dans notre cas nous n’avons pas besoin d’une grosse évolution en termes de service, nous avons une idée claire sur les choix de service à implémenter et cherchons à limiter les coûts, de plus les VPS donnent la possibilité de gérer nous-même l’infrastructure.
 Pour ces raisons il me semble plus logique de nous tourner vers la solution d’un hébergement sur VPS, de plus dans le cadre d'un apprentissage, il me semble aussi plus cohérent de me tourner vers le VPS pour sa prise en charge.
@@ -89,9 +86,6 @@ Notre choix se portera sur Hostinger dû à son incroyable réputation, en effet
 
 
 
-
-
-
 Bibliographie : 
 
 Comparatif VPS vs Cloud:
@@ -102,6 +96,8 @@ https://oxacloud.tn/blog-posts/cloud-vs-vps/#:~:text=Ainsi%2C%20la%20principale%
 https://www.stackconsole.io/is-cloud-or-VPS-the-better-option
 
 https://www.youtube.com/watch?v=QQZOt59s4O0
+
+https://www.blogdumoderateur.com/hebergement-web-partage-dedie-vps-cloud-avantages-inconvenients/
 
 Comparatif solution VPS:
 
