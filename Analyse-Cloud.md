@@ -2,10 +2,10 @@
 
 ## Besoins fonctionnels pour l’hébergement 
 Souhait de l’entreprise : 
-•	L’entreprise souhaite un prototype des configurations de service dont elle a besoin.
-•	Infrastructure basée sur des containers, pour héberger ceux-ci dans le cloud, pour permettre une migration facile.
-•	Infrastructure se doit d’être le plus durable possible.
-•	L’accès aux services internes se devra d’être sécurisé.
+* L’entreprise souhaite un prototype des configurations de service dont elle a besoin.
+* Infrastructure basée sur des containers, pour héberger ceux-ci dans le cloud, pour permettre une migration facile.
+* Infrastructure se doit d’être le plus durable possible.
+* L’accès aux services internes se devra d’être sécurisé.
 
 ## Eléments techniques à mettre en place 
 Le prototype d’infrastructure devra proposer : 
