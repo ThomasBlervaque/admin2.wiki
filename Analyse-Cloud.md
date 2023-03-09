@@ -9,10 +9,10 @@ Souhait de l’entreprise :
 
 ## Eléments techniques à mettre en place 
 Le prototype d’infrastructure devra proposer : 
-* Des services conteneurisés
+* Des services conteneurisés avec Docker
 * Un hébergement sur cloud, ou sur un VPS
-* Une sécurisation d’accès au VPS (ssh ?)
-* Hébergement 
+* Une sécurisation d’accès au VPS.
+
 
 ## Choix architecturaux :
 
