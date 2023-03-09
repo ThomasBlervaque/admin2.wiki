@@ -97,8 +97,7 @@ Bibliographie :
 Comparatif VPS vs Cloud:
 https://www.tophebergeur.com/blog/vps-vs-cloud/
 
-https://oxacloud.tn/blog-posts/cloud-vs-
-vps/#:~:text=Ainsi%2C%20la%20principale%20diff%C3%A9rence%20%C3%A9tant,maximale%20et%20une%20haute%20disponibilit%C3%A9.
+https://oxacloud.tn/blog-posts/cloud-vs-vps/#:~:text=Ainsi%2C%20la%20principale%20diff%C3%A9rence%20%C3%A9tant,maximale%20et%20une%20haute%20disponibilit%C3%A9.
 
 https://www.stackconsole.io/is-cloud-or-VPS-the-better-option
 
