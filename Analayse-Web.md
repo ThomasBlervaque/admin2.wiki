@@ -40,7 +40,37 @@ Blablabla
 
 ## Choix de la solutions 
 ## Instruction de configuration 
+Résume des étapes à faire : 
+1) Installer Docker 
+2) Créer un DockerFile avec l'image Apache et PHP
+3) Configurer la base de donnée avec un DockerFile
+4) Il faut créer un docker-compose pour gérer l'ensemble  
+
+## Quelques lignes de commandes : 
+### Installer Docker
+#### Mettre à jour son système
+``sudo yum update -y``
+
+#### Configuration du référentiel Docker 
+``sudo yum install yum-utils -y``
+``sudo yum-config-manager -add-repo https://download.docker.com/linux/centos/docker-ce.repo``
+#### Installer Docker 
+``sudo yum install docker-ce docker-ce-cli containerd.io``
+
+### Créer un DockerFile
+
+[Tutoriel pour  un Dockerfile Apache et PHP](https://www.blog-nouvelles-technologies.fr/253980/comment-utiliser-docker-pour-conteneuriser-php-et-apache/#:~:text=Cr%C3%A9ation%20d'un%20fichier%20Docker&text=Vous%20pouvez%20faire%20fonctionner%20un,sur%20php%3A8.0%2Dapache%20.&text=Ce%20fichier%20Dockerfile%20prend%20index,la%20racine%20du%20document%20Apache.)
+
+### Configurer la base de donnée
+
+[Lien pour configurer une BBD avec MySQL](https://betterprogramming.pub/setting-up-mysql-database-in-a-docker-d6c69a3e9afe)
+
+#### Bonus
+Voici un lien qui permet de comprendre pas mal de choses, c'est un guide complet : [Lien ](https://www.twaino.com/blog/creation-site-web/serveur-apache/)
+
 ## Bibliographie
 - [0] Link : date de l'article, consulté le : JJ/MM/AA
 - [1] https://www.zdnet.fr/guide-achat/quels-sont-les-serveurs-web-open-source-39840852.htm : date de l'artcile 18/08/2016 | consulté le 09/03/2023
 - [2] https://socialcompare.com/fr/comparison/apache-lightweight-web-servers-alternatives : date de dernière modification 12/07/2014 | consulté le 09/03/2023
+- [3] https://www.twaino.com/blog/creation-site-web/serveur-apache/ : consulté le 09/03/2023
+- [4] https://www.mister-hosting.com/tutoriels/vps/quest-ce-que-docker-et-comment-linstaller-sur-un-vps : consulté le 09/03/2023
