@@ -66,29 +66,30 @@ Inconvénients :
 * Des prix plus élevés que ceux des autres fournisseurs, surtout pour les plans VPS plus avancés.
 * Un support client parfois lent et peu réactif.
 
-### Vultr :
+### PlanetHoster :
 
 Avantages :
-* Des performances élevées et constantes, grâce à des serveurs hautes performances et à un réseau de livraison de contenu (CDN) intégré.
-* Un support client rapide et efficace, avec un temps de réponse moyen de moins de 10 minutes.
+* Disponnibilité des services supérieur à la moyenne.
+* Support accessible 24/7
+* Migration et nom de domaine offert
+* Entreprise éco-responsable ( infrastructure au Canada alimentées à 100% par énergie hydro-électrique, Infrastructure en France alimentées au maximum par des énergies renouvelables, les serveurs sont séléctionnés en fonction de leur efficacité énergétique, de leur performance et consommation)
 
-Inconvénients :
+Inconvénients : 
 
-* Des coûts de stockage supplémentaires pour les sauvegardes automatisées, qui peuvent rapidement faire grimper les coûts.
-* Un support client uniquement disponible par e-mail, chat ou ticket, sans option de support téléphonique.
-* Des options de déploiement limitées pour les applications populaires, avec un focus sur les installations de base pour les utilisateurs avancés.
-
-Notre choix se portera sur Hostinger dû à son incroyable réputation, en effet cette solution semble etre la meilleure en terme de budget et d'apprentissage.
-
+* Offre limitée 
+* Garantie limité à 14 jours
 
 
+Notre choix se portera sur Hostinger dû à son incroyable réputation, en effet cette solution semble etre la meilleure en terme de budget et d'apprentissage. Il offre aussi une meilleure fiabilité vis-à-vis de ses concurrent, et son interface simple et facile est aussi un atout.
 
+Notre choix aurait pu aussi se porter sur PlanetHoster pour son coté eco-responsable mais pour cause d'une fiabilité moindre comparé à Hostinger.
 
 
 
 Bibliographie : 
 
 Comparatif VPS vs Cloud:
+
 https://www.tophebergeur.com/blog/vps-vs-cloud/
 
 https://oxacloud.tn/blog-posts/cloud-vs-vps/#:~:text=Ainsi%2C%20la%20principale%20diff%C3%A9rence%20%C3%A9tant,maximale%20et%20une%20haute%20disponibilit%C3%A9.
@@ -107,10 +108,12 @@ https://www.ovhcloud.com/fr/
 
 https://www.hostinger.fr/
 
-https://www.logiciels.pro/logiciel-saas/vultr/
-
 https://www.journaldugeek.com/hebergeur/hostinger/
 
 https://fr-be.trustpilot.com/review/ovhcloud.com
+
+https://achetezlemeilleur.ca/planethoster-avis-complet/
+
+https://hebergeurs.top/planethoster
 
 
