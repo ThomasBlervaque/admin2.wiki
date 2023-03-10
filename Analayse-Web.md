@@ -30,15 +30,24 @@ Dans ce service on a besoin de 3 site web.
 
 ### Quelles sont les solutions existantes ?
 #### Apache 
-Blablabla
+Apache est sorti en 1995, il s'est longtemps imposé comme leader dans le monde des serveurs web.
 #### Nginx
-Blablabla
+Pour sa part Nginx est quant à lui sorti en 2004, c'est actuellement lui le leader des serveurs web.
 #### Lighttpd
-Blablabla
+Il a été dans le top des serveurs les plus utilisés, il a été écrit en C, Lighttpd est un solide candidat également.
 
 ### Tableau comparatif 
+Ils sont tous adaptés au projet, vu leurs utilisations dans le monde, ils ont tous une bonne documentation.
+|   Nom|   Open source|   Prix|   Avantages | Inconvénients |
+|---    |:-:    |:-:    |:-    |:--    |
+|   Apache |   Oui   |   Gratuit | Logiciel stable, Mise à jour régulière, facile à configurer, cela s'adapte facilement aux débutants | Problèmes de performances sur les sites web avec un énorme trafic |
+|   Nginx   |   Oui  |   Gratuit |    Meilleur evolutivité dans le temps qu'Apache, conçu sur mesure donc de bonnes performances | Nginx ne prend pas en charge .htaccess, pas comme Apache| 
+|   Lighttpd   |   Oui   |  Sur demande |   Il est rapide, flexible, il a de bonnes peformances | Cela ne supporte pas les fichiers htaccess ou encore htpasswd pas comme Apache| 
+
 
 ## Choix de la solutions 
+Mon choix se porte sur Apache pour les différentes raisons suivantes. Il est gratuit donc c'est parfait pour notre situation. Il est open source c'est un bonus, il a une bonne documentation vu sa popularité. Ses fonctionnalités sont adaptés au besoin que l'on aura de lui. Il est jugé simple pour les débutants ce qui est un plus vu notre cas. Il est disponible sur Windows, Linux, MacOS tout comme ses autres candidats.
+Il a déjà été utilisé en admin 1 via un laboratoire, et personnellement je l'ai déjà utilisé ce qui un bonus.
 ## Instruction de configuration 
 Résume des étapes à faire : 
 1) Installer Docker 
@@ -80,4 +89,9 @@ Voici un lien qui permet de comprendre pas mal de choses, c'est un guide complet
 - [8] https://fr.wikipedia.org/wiki/Apache_HTTP_Server :date de la dernière modification 09/02/2023 | consulté le 09/03/23
 - [9] https://fr.wikipedia.org/wiki/NGINX : date de la dernière modification 30/06/2021 | consulté le 09/03/23
 - [10] https://fr.wikipedia.org/wiki/Lighttpd : date de la dernière modification 16/02/2020 | consulté le 09/03/23
-- [
+- [11] https://detechter.com/the-battle-of-the-web-servers-apache-vs-nginx-vs-lighttpd-2/ : consulté le 09/03/23
+- [12] https://www.netspaceindia.com/web-server-types/ : dconsulté le 09/03/23
+- [13] https://iwf1.com/apache-vs-nginx-vs-lighttpd-comparing-performance-resource-usage-and-features/2 : ate de l'article 24/11/2017 | consulté le 09/03/23
+- [14] https://www.logiciels.pro/logiciel-saas/lighttpd-web-server/ : consulté le 09/03/2023
+- [15] https://www.hostinger.fr/tutoriels/quest-ce-quapache-serveur-web-apache : consulté le 09/03/2023
+- [16] https://www.opportunites-digitales.com/guide-complet-du-serveur-nginx/ : consulté le 09/03/2023
