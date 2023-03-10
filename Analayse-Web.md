@@ -33,10 +33,10 @@ Dans ce service on a besoin de 3 site web.
 Blablabla
 #### Nginx
 Blablabla
-#### Nodes
-Blablabla
 #### Lighttpd
 Blablabla
+
+### Tableau comparatif 
 
 ## Choix de la solutions 
 ## Instruction de configuration 
@@ -74,3 +74,10 @@ Voici un lien qui permet de comprendre pas mal de choses, c'est un guide complet
 - [2] https://socialcompare.com/fr/comparison/apache-lightweight-web-servers-alternatives : date de dernière modification 12/07/2014 | consulté le 09/03/2023
 - [3] https://www.twaino.com/blog/creation-site-web/serveur-apache/ : consulté le 09/03/2023
 - [4] https://www.mister-hosting.com/tutoriels/vps/quest-ce-que-docker-et-comment-linstaller-sur-un-vps : consulté le 09/03/2023
+- [5] https://www.blog-nouvelles-technologies.fr/253980/comment-utiliser-docker-pour-conteneuriser-php-et-apache/#:~:text=Cr%C3%A9ation%20d'un%20fichier%20Docker&text=Vous%20pouvez%20faire%20fonctionner%20un,sur%20php%3A8.0%2Dapache%20.&text=Ce%20fichier%20Dockerfile%20prend%20index,la%20racine%20du%20document%20Apache. : consulté le 09/03/2023
+- [6] https://betterprogramming.pub/setting-up-mysql-database-in-a-docker-d6c69a3e9afe : consulté le 09/03/2023
+- [7] https://detechter.com/the-battle-of-the-web-servers-apache-vs-nginx-vs-lighttpd-2/ : consulté le 09/03/2023
+- [8] https://fr.wikipedia.org/wiki/Apache_HTTP_Server :date de la dernière modification 09/02/2023 | consulté le 09/03/23
+- [9] https://fr.wikipedia.org/wiki/NGINX : date de la dernière modification 30/06/2021 | consulté le 09/03/23
+- [10] https://fr.wikipedia.org/wiki/Lighttpd : date de la dernière modification 16/02/2020 | consulté le 09/03/23
+- [
