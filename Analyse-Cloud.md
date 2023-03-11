@@ -42,6 +42,7 @@ Pour conclure les VPS offrent une performance plus prévisible et un coût infé
 Dans notre cas nous n’avons pas besoin d’une grosse évolution en termes de service, nous avons une idée claire sur les choix de service à implémenter et cherchons à limiter les coûts, de plus les VPS donnent la possibilité de gérer nous-même l’infrastructure.
 Pour ces raisons il me semble plus logique de nous tourner vers la solution d’un hébergement sur VPS, de plus dans le cadre d'un apprentissage, il me semble aussi plus cohérent de me tourner vers le VPS pour sa prise en charge.
 
+
 ## Comparatif des solutions d’hébergement VPS :
 
 ### Hostinger :
@@ -80,9 +81,13 @@ Inconvénients :
 * Garantie limité à 14 jours
 
 
-Notre choix se portera sur Hostinger dû à son incroyable réputation, en effet cette solution semble etre la meilleure en terme de budget et d'apprentissage. Il offre aussi une meilleure fiabilité vis-à-vis de ses concurrent, et son interface simple et facile est aussi un atout.
+Notre choix aurait du se porter sur Hostinger dû à son incroyable réputation, en effet cette solution semble etre la meilleure en terme de budget et d'apprentissage. Il offre aussi une meilleure fiabilité vis-à-vis de ses concurrent, et son interface simple et facile est aussi un atout.
 
 Notre choix aurait pu aussi se porter sur PlanetHoster pour son coté eco-responsable mais pour cause d'une fiabilité moindre comparé à Hostinger.
+
+Notre choix se portera sur OVH car leurs offres sont plus accessibles en terme de budget par mois en effet Hostinger n'offre que par tranche de 12 mois ce qui n'est pas possible pour notre budget en tant qu'étudiant, OVH offre la possibilité de prendre par tranche de 3 mois ce qui réduit considérablement le budget.
+
+
 
 
 
