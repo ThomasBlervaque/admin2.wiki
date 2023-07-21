@@ -7,7 +7,7 @@ Aussi, elle dispose deux adresses mail de références:
 
 Les employés doivent pouvoir consulter leur courrier électronique (un service de stockage mail) et en envoyer **à l'aide d'un client mail classique**, et non par les webmails. Ils doivent également pouvoir utiliser leurs mail en-dehors du réseau interne - par exemple, en déplacement ou à domicile.
 
-#Identification des besoins techniques
+# Identification des besoins techniques
 Pour répondre aux besoins identifiés plus haut, il faut:
 * 1 serveur pour l'envoie des mails
 * 1 serveur pour le stockage et réception des mails
