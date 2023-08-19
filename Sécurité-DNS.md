@@ -25,6 +25,14 @@
 
 Lui 
 
+# Tableau Recapitulatif
+| Menace                   | Probabilité | Impact | Estimation du risque | Contre-mesure |
+|--------------------------|-------------|--------|----------------------|---------------|
+| Cache Poisoning          | +++         | ++     | Important            |               |
+| DDoS (DNS Amplification) | +++         | +++    | Important            |               |
+| ID Spoofing              | ++          | ++     | Moyen                |               |
+| DNS Tunneling            | +           | ++     | Moyen                |               |
+
 # Bibliotheque
 1. Violino, B. (2022, 3 mars). The 5 big DNS attacks and how to mitigate them. Network World. https://www.networkworld.com/article/3409719/worst-dns-attacks-and-how-to-mitigate-them.html
 2. EPHEC Moodle : se connecter sur le site. (s. d.). https://moodle.ephec.be/mod/book/view.php?id=335557&chapterid=76304
