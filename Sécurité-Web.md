@@ -93,3 +93,5 @@ Finalement, il faut sauvegarder le fichier et lancer cette commande pour mettre 
 7. OWASP ModSecurity Core Rule Set | OWASP Foundation. (s. d.). https://owasp.org/www-project-modsecurity-core-rule-set/
 8. How to use the OWASP Top 10 as a standard - OWASP Top 10 : 2021. (s. d.). https://owasp.org/Top10/A00_2021_How_to_use_the_OWASP_Top_10_as_a_standard/
 9. https://www.f5.com/pdf/ebooks/preparing-for-the-new-owasp-top-10-and-beyond.pdf
+10. IONOS Cloud Documentation - Products. (s. d.). https://docs.ionos.com/cloud/
+11. Jethva, H. (2015, 29 octobre). Setting up Fail2Ban to protect Apache from DDOS attack. Make Tech Easier. https://www.maketecheasier.com/fail2ban-protect-apache-ddos/
