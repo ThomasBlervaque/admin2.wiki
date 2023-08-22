@@ -133,7 +133,63 @@ _dmarc  IN      TXT     "v=DMARC1; p=reject; pct=100; rua=mailto:thomas@mmes-3.e
 
 ### DKIM
 
-Pour installer DKIM,
+Pour installer DKIM, nous allons utiliser cette commande: `sudo apt-get install opendkim`.
+
+Nous allons modifier le fichier de configuration d'OpenDKIM `/etc/opendkim.conf` en indiquant/désactivant les commentaires des lignes suivantes:
+
+```
+Mode sv
+Keyfile
+KeyTable
+SigningTable
+ExternalIgnoreList
+InternalHosts
+
+Domain mmes-3.ephec-ti.be
+RequireSafeKeys False
+```
+
+Nous allons procéder à la configuration du fichier SigningTable `/etc/opendkim/SigningTable` en ajoutant la ligne suivante à la fin du fichier:
+
+``` 
+*mmes-3.ephec-ti.be default._domainkey. mmes-3.ephec-ti.be
+```
+
+Ensuite, nous allons procéder à la configuration du fichier KeyTable `/etc/opendkim/KeyTable` en ajoutant la ligne suivante  dans le fichier. Ceci indique l'emplacement de la clé privée DKIM: 
+
+``` 
+default._domainkey. mmes-3.ephec-ti.be mmes-3.ephec-ti.be:default:/etc/opendkim/keys/ mmes-3.ephec-ti.be/default.private
+```
+
+Ensuite, nous ouvrons le fichier de configuration TrustedHosts et nous ajoutons la ligne `*.mmes-3.ephec-ti.be` pour autoriser toutes les adresses email de notre domaine.
+
+Pour générer les clés publiques et privées que nous allons utiliser dans OpenDKIM:
+
+```
+sudo mkdir /etc/opendkim/keys/ mmes-3.ephec-ti.be
+sudo opendkim-genkey -b 1024 -d mmes-3.ephec-ti.be -D /etc/opendkim/keys/ mmes-3.ephec-ti.be -s default -v
+```
+
+Une fois les clés générées, il est nécessaire que OpenDKIM soit leurs propriétaires pour pouvoir les utiliser:
+
+```
+chown opendkim:opendkim /etc/opendkim/keys -R
+```
+
+La dernière étape consiste à connecter Postfix à OpenDKIM en passant vers la fichier de configuration de Postfix `/etc/postfix/main.cf` et ajouter ces lignes:
+
+```
+smtpd_milters = inet:127.0.0.1:8891
+non_smtpd_milters = $smtpd_milters
+milter_default_action = accept
+```
+
+Finalement, pour appliquer les changements:
+
+```
+sudo service opendkim restart
+sudo service postfix restart
+```
 
 # Bibliothéque
 
