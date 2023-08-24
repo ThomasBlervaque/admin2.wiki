@@ -10,7 +10,6 @@
 * [Configuration Mail](#)
 
 # Sécurité
-* [Sécurité Cloud/VPS](https://github.com/ThomasBlervaque/admin2/wiki/S%C3%A9curit%C3%A9-VPS)
 * [Sécurité DNS](https://github.com/ThomasBlervaque/admin2/wiki/S%C3%A9curit%C3%A9-DNS)
 * [Sécurité Web](https://github.com/ThomasBlervaque/admin2/wiki/S%C3%A9curit%C3%A9-Web)
 * [Sécurité Mail](https://github.com/ThomasBlervaque/admin2/wiki/S%C3%A9curit%C3%A9-Mail)
