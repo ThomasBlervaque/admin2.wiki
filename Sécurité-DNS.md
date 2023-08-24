@@ -44,7 +44,7 @@ Après, on génere une paire des clés ZSK (Zone Signing Key) par ce commande:
 ```dnssec-keygen -a RSASHA256 -b 2048 -n ZONE mmes-3.ephec-ti.be```
 
 Il faut ensuite signer la zone DNS avec DNSSEC en faisant ce commande:
-```dnssec-signzone -A -N INCREMENT -o mmes-3.ephec-ti.be -t ns.mmes-3.ephec-ti.be```
+```dnssec-signzone -A -N INCREMENT -o mmes-3.ephec-ti.be -t db.mmes-3.ephec-ti.be```
 
 Après la signature de la zone, il faut configurer le serveur DNS pour accepter le DNSSEC. Il suffit simplement d'ajouter les enregistrements DNSKEY (la clé publique) et DS (empreinte de DNSKEY) dans le zone DNS.
 
