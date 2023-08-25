@@ -549,3 +549,41 @@ INSERT INTO `stock` VALUES (NULL, 'jouet 2' , 8);
 INSERT INTO `stock` VALUES (NULL, 'jouet 3' , 4);
 ```
 </details>
+
+# Maintenance
+
+## Mise à jour d'Apache
+
+```
+sudo apt-get update
+sudo apt-get upgrade apache
+```
+
+## Ajout d'une nouvelle page web
+Il faut créer une nouvelle fichier `.html` et le placer dans le dossier web correspondant (interne ou public). Ensuite, il faut ajouter la localisation du fichier en se basant sur les exemples déjà présents:
+
+exemple:
+```
+location = /test.html { root /var/www/b2b/; internal; }
+```
+
+Finalement, il faut l'ajouter sur le Dockerfile.
+
+## Ajout d'un nouveau site
+Il faut créer un nouveau fichier de configuration `.conf` dans le dossier web correspondant (interne ou public). Ensuite, il faut écrire une configuration en se basant sur une qui est déjà réalisée et en modifiant appropriement. Après, il faut renseigner le domaine sur site dans le DNS en utilisant un `CNAME`. Et finalement, il faut l'ajouter sur le Dockerfile.
+
+# Troubleshooting
+
+## Logging
+Nous pouvons chercher ces éléments à observer pour trouver des informations de debug:
+* soit par `docker logs <container>`
+* soit par les logs dans le container: `/var/log/apache/access.log`, `/var/log/apache2/access.log`, et `/etc/httpd/logs/access_log`
+
+## Erreurs fréquentes
+* Syntaxe dans le code PHP
+   * Vérifier les logs dans `/var/log/apache/access.log` ou `/var/log/apache2/access.log` et `/var/log/php7.4-fpm.log`
+* Erreur 500
+   * Vérifier les logs dans `/var/log/apache/access.log` ou `/var/log/apache2/access.log`
+   * Vérifier le tournement du container avec `docker ps`
+* Localisation dans les fichiers `.conf`:
+   * Bien indiquez l'emplacement exact des fichiers `.html` / `.php` 
