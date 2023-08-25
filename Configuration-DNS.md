@@ -29,7 +29,44 @@ ns.tmes-3.ephec-ti.be. IN A 51.91.248.16
 Grâce à cela, toutes les requêtes concernant notre zone `mmes-3.ephec-ti.be` arrivant sur le NS de `ephec-ti.be` sera délégué à notre SOA externe.
 
 # Docker Compose
-Nous trouvons notre fichier Docker Compose [ici](https://github.com/ThomasBlervaque/admin2/blob/main/Intra/docker-compose.yml). Ce fichier nous permet de lancer tous les containers qui se trouvent dans le dossier `Intra`.
+Nous trouvons notre fichier Docker Compose [ici](https://github.com/ThomasBlervaque/admin2/blob/main/Intra/docker-compose.yml). Ce fichier nous permet de relier tous nos services dans le dossier `Intra` et les déployer dans seulement 2 lignes de commandes:
+
+* `docker compose up -d`: lancement du docker compose en mode detached (background)
+* `docker compose down`: arrêt des services du fichier
+
+## Services
+Dans la partie `services`, un service à déployer est écrit comme tel:
+
+```
+<nom_du_service>:
+  build:
+    context: <chemin_vers_dockerfile>
+    dockerfile: <nom_du_dockerfile>
+  container_name: <nom_personnalisé>
+  networks:
+    <nom_du_reseau>:
+      ipv4_address: <ip_statique>
+```
+
+et ces options supplémentaires peuvent être ajoutées:
+
+* `dns`: l'adresse IP d'au moins un serveur à ajouter au container; Docker reconnaît celui de l'hôte par défaut
+* `ports`: les ports à ouvrir entre le conteneur et l'hôte pour la communication à l'extérieur.
+
+## Réseaux
+Dans la partie `networks`, un réseau (ou sous-réseau) est écrit ainsi:
+
+```
+<nom_du_reseau>:
+  name: <nom_du_reseau>
+  ipam:
+    driver: default
+    config:
+      - subnet: <ip_reseau_et_son_masque> (ex: 192.168.0.0/24)
+        gateway: <ip_statique> (optionnel car docker prend la première adresse disponible par défaut)
+```
+
+Docker n'autorisera pas la création d'un sous-réseau qui porte la même plage d'adresse que le réseau bridge (Docker par défaut).
 
 # Fichiers de configuration
 
@@ -324,3 +361,54 @@ et nous pouvons tester la résolution des noms avec ce commande:
 ```
 dig ns.mmes-3.ephec-ti.be
 ```
+
+# Maintenance du service
+
+## SOA
+
+Pour ajouter de futurs services, il faut créer un resource record pour chaque service supplémentaire: un dans le fichier zone, ET un dans le fichier de reverse zone. Il faut préciser le type pour ajouter un RR dans une zone:
+* A pour IPv4
+* AAAA pour IPv6
+* MX pour le mail
+
+Exemple: `<nom>    IN     A    <ip_du_service>`
+
+Pour la reverse zone, il faut simplement préciser le dernier octet de l'adresse IP et son nom correspondant
+
+Exemple: `24    IN    PTR    exemple.woodytoys.lab.`
+
+### Troubleshooting
+
+Si des erreurs venaient à survenir, il faut penser aux suivants:
+
+* vérifier l'ouverture des port 53 TCP et UDP sur la machine et les conteneurs Docker
+* vérifier la syntaxe correcte sur la configuration des fichiers de zones, la présence du paramètre `$ORIGIN`, et l'assignation de l'adresse exacte pour chaque service
+* vérifier la référencement correcte pour les fichier named.conf du SOA
+
+Si le problème survient, nous pouvons vérifier les logs dans le dossier `/var/log` du conteneur défaillant.
+
+## Resolver
+
+Pour maintenir un résolveur fonctionnel, il faut ajouter dans le fichier `named.conf` les futures zones à relayer en précisant:
+
+* son nom
+* son type
+* l'IP vers laquelle on souhaite rediriger
+
+N'oubliez pas d'ajouter la reverse zone également si configuré sur le SOA.
+
+Exemple:
+
+```
+zone "<nom_du_domaine>" IN {
+    type forward;
+    forwarders { <ip_du_SOA> };
+    forward only;
+```
+
+### Troubleshooting
+
+Si des erreurs venaient à survenir, il faut penser aux suivants:
+
+* vérifier l'ouverture des port 53 TCP et UDP sur la machine et les conteneurs Docker
+* vérifier la référencement correcte pour les fichier named.conf du SOA
