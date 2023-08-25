@@ -5,7 +5,7 @@
 * [Schematique](https://github.com/ThomasBlervaque/admin2/wiki/Analyse-Schema)
 
 # Documentation
-* [Configuration DNS](#)
+* [Configuration DNS](https://github.com/ThomasBlervaque/admin2/wiki/Configuration-DNS)
 * [Configuration Web](#)
 * [Configuration Mail](#)
 
