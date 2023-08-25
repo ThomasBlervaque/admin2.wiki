@@ -15,4 +15,4 @@
 * [Sécurité Mail](https://github.com/ThomasBlervaque/admin2/wiki/S%C3%A9curit%C3%A9-Mail)
 
 # Vidéos 
-* [Configuration Mail](https://github.com/ThomasBlervaque/admin2/wiki/Vidéos)
+* [Vidéos](https://github.com/ThomasBlervaque/admin2/wiki/Vidéos)
