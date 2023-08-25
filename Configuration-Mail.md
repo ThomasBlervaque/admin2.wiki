@@ -1154,3 +1154,73 @@ maxretry  = 5
 ```
 </details>
 
+# Maintenance 
+## Postfix
+Pour mettre à jour Postfix, il faut suivre les commandes suivantes:
+
+```
+service postfix stop
+apt-get install --only-upgrade postfix
+service postfix start
+```
+
+également faisable avec ces commandes:
+
+```
+sudo apt-get update
+sudo apt-get upgrade postfix
+```
+
+## Dovecot
+Pour mettre à jour Dovecot, il faut des commandes suivantes, similaires à Postfix:
+
+```
+service dovecot stop
+apt-get install --only-upgrade dovecot
+service dovecot start
+```
+
+également faisable avec ces commandes:
+
+```
+sudo apt-get update
+sudo apt-get upgrade dovecot
+```
+
+# Troubleshooting
+## Recherche des signes
+Quand Postfix ne reçoit ou ne distribue pas de courrier, il faut d'abord rechercher les erreurs qui empêche le fonctionnement de Postfix:
+
+```
+grep '(warning|error|fatal|panic):' /some/log/file | more
+```
+
+* `panic`: un problème de logiciel que seul le programmer peut résoudre
+* `fatal`: fichiers manquants, autorisations incorrectes, ou des paramètres de fichiers de configuration incorrectes qui sont possibles à resoudre
+* `error`: conditions d'erreur
+* `warning`: erreur non fatale, des problèmes que l'on ne sait pas forcement résoudre mais pourraient devenir un problème pour la suite
+
+## Logs Postfix
+Nous pouvons inspecter les fichiers logs de Postfix dans ces lieux:
+* `/var/log/maillog`
+* `/var/log/mail`
+
+## Logs Dovecot
+Pour consulters les logs d'erreurs du service Dovecot nous avons deux options:
+
+```
+doveadm log find
+doveadm log errors
+```
+
+ou
+
+```
+/var/log/dovecot.log
+```
+
+## Erreurs fréquentes
+* Le fournisseur bloque le port 25
+    * Il est possible que certains fournisseurs internet bloque le port 25, qui bloque les mails entrants et sortants. Dans ce cas, il faut changer le port d'écoute de mail.
+* Le malconfiguration de fichier `/etc/dovecot/conf.d/10-master.conf`
+* Un mailbox remplie empêche le service de recevoir plus aucun mail entrant.
