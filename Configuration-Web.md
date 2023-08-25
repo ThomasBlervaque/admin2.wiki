@@ -42,6 +42,18 @@ web-in:
 
 # Fichiers de configuration
 
+Nous avons ces sites à déployer:
+* un site web public présentant ses produits ([www.mmes-3.ephec-ti.be](www.mmes-3.ephec-ti.be))
+* un site de vente en ligne réservé aux revendeurs ([https://b2b.mmes-3.ephec-ti.be/](https://b2b.mmes-3.ephec-ti.be/))
+
+Le site de vente est dynamique, vu qu'il doit être lié à une base de données, et donc doit être en relation avec notre DB afin de récupérer les produits que nous proposons sur notre site.
+
+Le site web public est un simple site sans connexion à la DB, et permet que de présenter le site.
+
+Notre DB se trouve dans la Trusted Zone, une zone super protégé dans notre réseau interne. Seul notre site web dynamique peut avoir accès à la DB pour le protéger au maximum. Nous l'avons déployé dans un autre conteneur Docker, et nous définissons le mode de passe de connéxion à la DB admin dans le Dockerfile lié au conteneur.
+
+Les deux sites publiques se trouvent dans la DMZ, une zone de notre domaine accessible depuis l'internet. Seule les services accessibles depuis l'exterieur doivent s'y trouver pour protéger le réseau interne de la corruption.
+
 ## Site Web Interne
 
 <details>
