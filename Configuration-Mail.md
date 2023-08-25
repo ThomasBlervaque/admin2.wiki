@@ -8,12 +8,12 @@ Mail
 |   ├─ master.cf
 ├─ dovecot
 |   ├─ dovecot.conf
-|   ├─ conf.d/
-|   |   ├─ 10-auth.conf
-|   |   ├─ 10-mail.conf
-|   |   ├─ 10-master.conf
-|   |   ├─ 10-ssl.conf
-|   |   ├─ ...
+|   ├─ 10-auth.conf
+|   ├─ 10-mail.conf
+|   ├─ 10-master.conf
+├─ fail2ban
+|   ├─ custom.conf
+|   ├─ jail.local
 ├─ Dockerfile
 ```
 
