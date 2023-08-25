@@ -6,7 +6,7 @@
 
 # Documentation
 * [Configuration DNS](https://github.com/ThomasBlervaque/admin2/wiki/Configuration-DNS)
-* [Configuration Web](#)
+* [Configuration Web](https://github.com/ThomasBlervaque/admin2/wiki/Configuration-Web)
 * [Configuration Mail](#)
 
 # Sécurité
