@@ -304,3 +304,23 @@ zone "mmes-3.ephec-ti.be" {
 };
 ```
 </details>
+
+# Configuration de bind9
+
+La configuration de bind9 est relativement simple; il suffit de créer une zone et d'y ajouter les informations nécessaires à celle-ci.
+
+Dans le fichier `/etc/bind/named.conf`, il faut ajouter la zone `mmes-3.ephec-ti.be`.
+
+Ensuite, il faut faire ce zone en créant un fichier nommé `db.mmes-3`. Ce fichier contient toutes les informations étant résolvables publiquement (Resource Record).
+
+Après la création de ces 2 fichiers, nous devons redémarrer le service:
+
+```
+service named restart
+```
+
+et nous pouvons tester la résolution des noms avec ce commande:
+
+```
+dig ns.mmes-3.ephec-ti.be
+```
